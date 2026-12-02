@@ -40,7 +40,9 @@ this does require the [bacon](https://crates.io/crates/bacon) crate.
 
 A bit of text describing my experience with creating a solution for a specific day.
 
-* day 1: i decided to reuse the exact same template as last year since I remembered about AoC just 6 hours before it started.
+* day 1: I decided to reuse the exact same template as last year since I remembered about AoC just 6 hours before it started.
+
+* day 2: Can be optimized a bit more with some math, but why bother when there's a perfectly fine part 1 solution?
 
 ---
 
