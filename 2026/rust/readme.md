@@ -44,6 +44,10 @@ A bit of text describing my experience with creating a solution for a specific d
 
 * day 2: Can be optimized a bit more with some math, but why bother when there's a perfectly fine part 1 solution?
 
+* day 3: Getting those diagonal lines just right took way too long to adjust.
+
+* day 4: Carried by having a good stl and itertools.
+
 ---
 
 Thanks for reading!
