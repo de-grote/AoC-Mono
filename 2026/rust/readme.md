@@ -48,6 +48,8 @@ A bit of text describing my experience with creating a solution for a specific d
 
 * day 4: Carried by having a good stl and itertools.
 
+* day 5: Shoutout to the people who did this without converting the numbers to string.
+
 ---
 
 Thanks for reading!
