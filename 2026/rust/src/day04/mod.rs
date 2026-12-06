@@ -5,8 +5,14 @@ pub fn part1(input: &str) -> Answer<usize> {
     let mut count = 0;
     for seq in seqs {
         for c in 1.. {
-            let groups = seq.iter().enumerate().map(|(i, v)| (i % c, v)).into_group_map();
-            let b = groups.values().all(|v| v.iter().copied().flatten().all_equal());
+            let groups = seq
+                .iter()
+                .enumerate()
+                .map(|(i, v)| (i % c, v))
+                .into_group_map();
+            let b = groups
+                .values()
+                .all(|v| v.iter().copied().flatten().all_equal());
             if b {
                 count += c;
                 break;
@@ -20,8 +26,14 @@ pub fn part2(input: &str) -> Answer<usize> {
     let (_, seqs) = parse(input)?;
     let seq = seqs.into_iter().flatten().collect_vec();
     for c in 1.. {
-        let groups = seq.iter().enumerate().map(|(i, v)| (i % c, v)).into_group_map();
-        let b = groups.values().all(|v| v.iter().copied().flatten().all_equal());
+        let groups = seq
+            .iter()
+            .enumerate()
+            .map(|(i, v)| (i % c, v))
+            .into_group_map();
+        let b = groups
+            .values()
+            .all(|v| v.iter().copied().flatten().all_equal());
         if b {
             return Ok(c);
         }

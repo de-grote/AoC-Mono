@@ -42,5 +42,6 @@ fn parse(input: &str) -> IResult<&str, Vec<i32>> {
         'b' => Some(4),
         'v' => Some(5),
         _ => None,
-    })).parse(input)
+    }))
+    .parse(input)
 }
