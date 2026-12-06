@@ -50,6 +50,8 @@ A bit of text describing my experience with creating a solution for a specific d
 
 * day 5: Shoutout to the people who did this without converting the numbers to string.
 
+* day 6: I tried to do some fancy matrix multiplication stuff for part 2, but then I remembered I have no clue how that works.
+
 ---
 
 Thanks for reading!
