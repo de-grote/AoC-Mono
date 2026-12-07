@@ -52,6 +52,8 @@ A bit of text describing my experience with creating a solution for a specific d
 
 * day 6: I tried to do some fancy matrix multiplication stuff for part 2, but then I remembered I have no clue how that works.
 
+* day 7: I had to install Z3 for this one, and it took 7 hours, another day wasted...
+
 ---
 
 Thanks for reading!

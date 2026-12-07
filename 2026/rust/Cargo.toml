@@ -1,5 +1,5 @@
 [package]
-name = "aoc2025"
+name = "aoc2026"
 version = "0.1.0"
 edition = "2024"
 authors = ["de_grote"]
@@ -16,6 +16,4 @@ itertools = "0.15.0"
 nom = "8.0.0"
 num = "0.4.3"
 ureq = "3.5.2"
-
-[features]
-day12_ilp = ["good_lp/highs"]
+z3 = "0.25.0"
