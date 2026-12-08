@@ -29,6 +29,13 @@ fn get_loc<'a>(
     res
 }
 
+#[cfg(not(feature = "z3"))]
+pub fn part2(input: &str) -> Answer<String> {
+    let _ = input;
+    Ok("idk".into())
+}
+
+#[cfg(feature = "z3")]
 pub fn part2(input: &str) -> Answer<String> {
     let (_, input) = parse(input)?;
     let names: HashSet<&str> = input
@@ -92,6 +99,7 @@ pub fn part2(input: &str) -> Answer<String> {
     ))
 }
 
+#[cfg(feature = "z3")]
 fn real(i: i32) -> z3::ast::Real {
     z3::ast::Int::from_i64(i as i64).to_real()
 }

@@ -16,4 +16,8 @@ itertools = "0.15.0"
 nom = "8.0.0"
 num = "0.4.3"
 ureq = "3.5.2"
-z3 = "0.25.0"
+z3 = { version = "0.25.0", optional = true }
+
+[features]
+z3 = ["dep:z3"]
+default = ["z3"]
