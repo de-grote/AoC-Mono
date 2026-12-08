@@ -54,6 +54,8 @@ A bit of text describing my experience with creating a solution for a specific d
 
 * day 7: I had to install Z3 for this one, and it took 7 hours, another day wasted...
 
+* day 8: This has to be the worst encryption to use
+
 ---
 
 Thanks for reading!

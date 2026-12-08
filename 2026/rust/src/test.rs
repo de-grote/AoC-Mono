@@ -140,3 +140,12 @@ D is between E and B
 ",
     "10185,13797"
 );
+gen_test!(
+    day08,
+    "Seed: abcde
+Password start: 60
+Password length: 8
+",
+    "dceacbed",
+    "edebcaac"
+);
