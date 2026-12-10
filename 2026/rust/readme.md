@@ -58,6 +58,8 @@ A bit of text describing my experience with creating a solution for a specific d
 
 * day 9: My code is a fire hazard with all these matches.
 
+* day 10: The code for part 2 takes about 15m to run, but I spend about 15m writing it so it's a fair balance.
+
 ---
 
 Thanks for reading!
