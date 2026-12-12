@@ -40,7 +40,7 @@ pub fn diagonal_points(point: IVec2) -> [IVec2; 4] {
     ]
 }
 
-/// Represents a orthogonal direction
+/// Represents an orthogonal direction
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub enum Direction {
     Up,

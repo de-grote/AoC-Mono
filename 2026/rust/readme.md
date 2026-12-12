@@ -62,6 +62,8 @@ A bit of text describing my experience with creating a solution for a specific d
 
 * day 11: I love my ranges, they're so inclusive <3.
 
+* day 12: Nice puzzle to end this year with, can't wait for next year!
+
 ---
 
 Thanks for reading!
